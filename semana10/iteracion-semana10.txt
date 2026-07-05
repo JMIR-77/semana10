@@ -1,0 +1,17 @@
+¿Qué 2 tareas del backlog haría primero?
+
+1. Registrar una incidencia (historia de usuario 1)
+2. Recibir alerta en Telegram al registrar un reporte (historia de usuario 2)
+
+¿Por qué son las más importantes?
+Estas dos tareas forman el flujo básico del sistema: sin la capacidad de
+registrar reportes no hay información, y sin notificaciones el coordinador
+no puede responder a tiempo. Son la base sobre la que se construye todo
+lo demás.
+
+Definición de terminado:
+Una tarea está terminada cuando cumple estos criterios:
+1. Funciona correctamente y sin errores al probarla.
+2. Fue probada con al menos un caso real o simulado.
+3. El código quedó registrado en Git con un commit descriptivo.
+4. No expone datos sensibles ni credenciales en el repositorio.

@@ -1,0 +1,15 @@
+Las metodologías ágiles permiten organizar el trabajo en ciclos cortos y
+enfocados, lo que ayuda a las comunidades a ver resultados concretos rápido
+y ajustar el rumbo según las necesidades reales. En lugar de planear todo
+desde el inicio, se trabaja por prioridades, lo que reduce el desperdicio
+de esfuerzo y mantiene al equipo motivado.
+
+La automatización con herramientas como n8n elimina tareas repetitivas y
+garantiza que las notificaciones lleguen a tiempo sin depender de que alguien
+esté revisando el sistema constantemente. Esto es clave en contextos
+comunitarios donde los voluntarios tienen tiempo limitado. Telegram, por su
+parte, es una herramienta accesible que permite coordinar equipos, enviar
+alertas y mantener informados a los participantes sin necesidad de
+infraestructura compleja. En conjunto, estas herramientas fortalecen la
+capacidad organizativa de cualquier comunidad que quiera usar la tecnología
+para mejorar su participación y sus procesos colectivos.

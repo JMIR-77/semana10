@@ -1,0 +1,21 @@
+Flujo de automatización con n8n y Telegram:
+
+Evento que activa el flujo:
+Un ciudadano envía un nuevo reporte a través de la API (petición POST
+a /reportes). Este evento dispara el flujo en n8n.
+
+Acción:
+n8n detecta el nuevo registro y envía un mensaje automático al canal
+de Telegram del equipo coordinador.
+
+Mensaje que se enviaría a Telegram:
+"Nuevo reporte recibido en el sistema. Tipo: Infraestructura.
+Por favor revisa el panel para ver los detalles."
+
+Información que NO debe enviarse por seguridad:
+- Nombres completos de los ciudadanos.
+- Números de documento de identidad.
+- Direcciones exactas o datos de ubicación sensibles.
+- Números de teléfono o correos electrónicos.
+- Tokens de acceso, claves o contraseñas.
+- Cualquier dato que permita identificar directamente a una persona.
